@@ -1,0 +1,12 @@
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Credentials
+*-service-account.json
+gcp-credentials.json

@@ -1,0 +1,16 @@
+[project]
+name = "heyhi"
+version = "0.1.0"
+description = "Mini Skill & Competency Graph System — SkillsFuture graph on Neo4j with a FastAPI + LLM query interface"
+readme = "README.md"
+requires-python = ">=3.14.2"
+dependencies = [
+    "fastapi>=0.139.0",
+    "google-genai>=2.10.0",
+    "neo4j>=6.2.0",
+    "pydantic-settings>=2.14.2",
+    "uvicorn[standard]>=0.50.0",
+]
+
+[dependency-groups]
+dev = []
